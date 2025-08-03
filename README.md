@@ -1,7 +1,3 @@
-
-## 📈 README.md Code for `PowerBI_AdventureWorks_Sales_Analysis`
-
-```markdown
 # 📈 AdventureWorks Sales Analysis Dashboard (Power BI)
 
 This Power BI dashboard provides a comprehensive analysis of sales data from the AdventureWorks dataset. It offers key insights into sales performance, product trends, customer demographics, and regional contributions, enabling data-driven sales strategies.
@@ -22,12 +18,12 @@ This Power BI dashboard provides a comprehensive analysis of sales data from the
 
 ## 📈 Dashboard Screenshots
 
-<img width="1368" height="776" alt="image" src="https://github.com/user-attachments/assets/045273c4-ce95-4266-9303-a930a5e29eec" />
+<img width="1347" height="759" alt="image" src="https://github.com/user-attachments/assets/98bc1537-63e1-4e87-99f9-2cf3100893ce" />
 
 ## 📁 Project Files
 
 * `AdventureWorks Sales.pbix`: The main Power BI Desktop file.
-
+* `data/`: (If applicable) Folder containing any extracted source data (e.g., `AdventureWorks_Sales_Data.csv`).
 
 ## 💡 Insights & Learnings
 
@@ -40,8 +36,9 @@ This Power BI dashboard provides a comprehensive analysis of sales data from the
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/NiluAnalytics/PowerBI_AdventureWorks_Sales_Analysis.git
+    git clone [https://github.com/NiluAnalytics/PowerBI_AdventureWorks_Sales_Analysis.git](https://github.com/NiluAnalytics/PowerBI_AdventureWorks_Sales_Analysis.git)
     ```
+    *(Make sure "PowerBI_AdventureWorks_Sales_Analysis" matches the exact name of your repository on GitHub.)*
 
 2.  **Open with Power BI Desktop:** Download and install [Power BI Desktop](https://powerbi.microsoft.com/en-us/downloads/) if you don't have it. Then, simply open the `AdventureWorks Sales.pbix` file from the cloned folder.
 
